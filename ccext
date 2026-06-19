@@ -18,7 +18,7 @@ if [ "$LINK" -ne 0 ]; then
     LFLAGS+=" -lSDL2 -L$DIR/build/.libs "
     echo ${OSTYPE::5}
     case "${OSTYPE::5}" in
-        linux*)     export LD_LIBRARY_PATH=`realpath $DIR/build/.libs`;;
+        linux*)    export LD_LIBRARY_PATH=`realpath $DIR/build/.libs`;;
         darwi*)    export DYLD_LIBRARY_PATH=`realpath $DIR/build/.libs`;;
         *)          echo "unknown system";;
     esac
