@@ -6,7 +6,7 @@ enum { RESEED = 0 };
 
 #include "src/mod/savechar.c"
 
-#include "platform/platform.c"
+#include "src/platform/platform.c"
 
 enum { TEST_CREATURE = 0 };
 enum { TEST_REPLAY = 0 };
